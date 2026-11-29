@@ -1,0 +1,53 @@
+# User-owned game data and generated disc images
+*.rvz
+*.iso
+*.iso.tmp
+*.so
+disc1/
+disc2/
+patched1/
+patched2/
+
+# Local models, environments and extracted game resources
+.venv-mt/
+opus-model/
+opus-ct2-int8/
+*.zip
+catalog*.json
+*-unique-resources.json
+*-resource-languages.json
+*-english-resources.json
+*-codec-boundaries.json
+disc*-textures/
+disc*-texture-*.json
+texture-contact-*.jpg
+texture-contact-index.json
+textures-disc1-ptbr/
+.ocr-tmp/
+
+# Generated patches and test captures
+*.json.gz
+overflow.json
+codec-pool-overflows.json
+gcx-overflow.json
+screen-*.png
+ready-screen.png
+validation-screen.png
+validation-screen2.png
+card-screen.png
+steam-grid-cover.png
+text-texture-reference/
+texture-tools-reference/
+tools-reference/
+__pycache__/
+
+# Working notes and game-derived intermediate data
+batch-d1-*.txt
+fst*.json
+STATUS.json
+patch-report.json
+disc*-local-*.json
+translations-local*.json
+translations-disc1-with-local-drafts.json
+translations-disc2-*.json
+translations-reviewed-before-local-mt.json

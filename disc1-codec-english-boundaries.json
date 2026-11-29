@@ -1,0 +1,1640 @@
+[
+  {
+    "block": 0,
+    "end": 3,
+    "entries": 18,
+    "prev": "Try to pick up an enemy's fallen weapon!\n",
+    "next": "Snake, qu'est-ce que tu attends ?\nOccupe-toi de ces brutes et dégage de là !\n"
+  },
+  {
+    "block": 1,
+    "end": 431,
+    "entries": 2584,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 2,
+    "end": 325,
+    "entries": 1943,
+    "prev": "If you rest there for a while, your Grip\nGauge will slowly recover. Keep an eye\non your gauge and proceed with caution.\n",
+    "next": "Snake, tu as une meilleure prise. Tes\nefforts commencent à payer.\n"
+  },
+  {
+    "block": 3,
+    "end": 8,
+    "entries": 48,
+    "prev": "Snake, can you turn your neck? Take a\nlook around.\n",
+    "next": "Snake, attends un peu. Tu as oublié tes\naffaires.\n"
+  },
+  {
+    "block": 4,
+    "end": 9,
+    "entries": 54,
+    "prev": "Snake, they're using a searchlight to\nsweep the area. Make sure you stay out\nof the beam.\n",
+    "next": "Si tu as des questions sur les armes ou\nl'équipement, pose-les à Nastasha,\nnotre analyste militaire.\n"
+  },
+  {
+    "block": 5,
+    "end": 1,
+    "entries": 6,
+    "prev": "There's no turning back now, Snake.\nYou've got a job to do, and you're our only\nhope. The world is counting on you.\n",
+    "next": "Tu ne peux plus reculer, Snake. Tu as\nune mission à accomplir et tu es notre seul\nespoir. La planète compte sur toi.\n"
+  },
+  {
+    "block": 6,
+    "end": 26,
+    "entries": 155,
+    "prev": "you might be able to use the truck\nto get around.\n",
+    "next": "Si tu as des questions sur les armes ou\nl'équipement, pose-les à Nastasha,\nnotre analyste militaire.\n"
+  },
+  {
+    "block": 7,
+    "end": 7,
+    "entries": 42,
+    "prev": "Snake, hurry up and get in there!\nThat Hind will be coming back\nsoon.\n",
+    "next": "La base a sûrement un système de\nventilation pour recycler l'air.\n"
+  },
+  {
+    "block": 8,
+    "end": 3,
+    "entries": 18,
+    "prev": "When the O2 Gauge reaches zero, your\nLife Gauge will begin to go down.\n",
+    "next": "La O2 Gauge s'affiche dès que tu es\nsous l'eau ou entouré de gaz.\n"
+  },
+  {
+    "block": 9,
+    "end": 11,
+    "entries": 66,
+    "prev": "You can't be careless, even in Intrusion\nView. That clear?\n",
+    "next": "Snake, tu dois d'abord trouver le chef du\nDARPA. Cherche des indices.\n"
+  },
+  {
+    "block": 10,
+    "end": 11,
+    "entries": 66,
+    "prev": "You can't be careless, even in Intrusion\nView. That clear?\n",
+    "next": "Snake, tu dois d'abord trouver le chef du\nDARPA. Cherche des indices.\n"
+  },
+  {
+    "block": 11,
+    "end": 10,
+    "entries": 60,
+    "prev": "Snake, it looks as though that locker is\nsecured. If you need to use a locker, find\none that's unlocked.\n",
+    "next": "Des casiers métalliques, Snake. Tu devrais\npouvoir t'y cacher et éviter les\npatrouilles ennemies.\n"
+  },
+  {
+    "block": 12,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, you can climb onto anything up to\nabout waist height by pressing the Action\nButton. This might come in handy.\n",
+    "next": "Snake, pour grimper sur un objet pas plus\nhaut que ta taille, appuie sur le bouton\nAction. C'est bon à savoir.\n"
+  },
+  {
+    "block": 13,
+    "end": 166,
+    "entries": 996,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Snake, n'oublie pas que c'est une\nmission secrète. Il y a pas mal de\nbrutes dans le coin et tu es tout seul.\n"
+  },
+  {
+    "block": 14,
+    "end": 4,
+    "entries": 24,
+    "prev": "You can stand up by pressing the Crawl\nButton again.\n",
+    "next": "Snake, tu devras ramper pour\ntraverser.\n"
+  },
+  {
+    "block": 15,
+    "end": 3,
+    "entries": 18,
+    "prev": "When the O2 Gauge reaches zero, your\nLife Gauge will begin to go down.\n",
+    "next": "La O2 Gauge s'affiche dès que tu es\nsous l'eau ou entouré de gaz.\n"
+  },
+  {
+    "block": 16,
+    "end": 4,
+    "entries": 24,
+    "prev": "Be careful, though.\n",
+    "next": "Snake, il y a un ascenseur. Prends-le\npour aller au rez-de-chaussée.\n"
+  },
+  {
+    "block": 17,
+    "end": 2,
+    "entries": 12,
+    "prev": "Shake the enemies off somehow.\n",
+    "next": "As-tu été repéré, Snake ? Les ascenseurs\nne marcheront pas si tu es en mode\nEvasion ou Alerte.\n"
+  },
+  {
+    "block": 18,
+    "end": 2,
+    "entries": 12,
+    "prev": "After you pass through a puddle, your feet\nwill be wet for a while, and the enemy\nmight be able to track you. Be careful.\n",
+    "next": "Snake, évite les flaques d'eau. Le bruit\npourrait alerter tes ennemis. Sois\nprudent.\n"
+  },
+  {
+    "block": 19,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, you can climb onto anything up to\nabout waist height by pressing the Action\nButton. This might come in handy.\n",
+    "next": "Snake, pour grimper sur un objet pas plus\nhaut que ta taille, appuie sur le bouton\nAction. C'est bon à savoir.\n"
+  },
+  {
+    "block": 20,
+    "end": 19,
+    "entries": 114,
+    "prev": "Look down in First-Person View to get\nthe timing right.\n",
+    "next": "Si tu vois une rambarde à hauteur de taille,\nplace-toi à côté et appuie sur le bouton\nAction.\n"
+  },
+  {
+    "block": 21,
+    "end": 19,
+    "entries": 114,
+    "prev": "Look down in First-Person View to get\nthe timing right.\n",
+    "next": "Si tu vois une rambarde à hauteur de taille,\nplace-toi à côté et appuie sur le bouton\nAction.\n"
+  },
+  {
+    "block": 22,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 23,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 24,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 25,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, you'll never be able to get through\nthe front door. Find some other way to get\nin.\n",
+    "next": "Snake, tu ne pourras jamais passer par la\nporte principale. Trouve un autre moyen.\n"
+  },
+  {
+    "block": 26,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, you can climb onto anything up to\nabout waist height by pressing the Action\nButton. This might come in handy.\n",
+    "next": "Snake, pour grimper sur un objet pas plus\nhaut que ta taille, appuie sur le bouton\nAction. C'est bon à savoir.\n"
+  },
+  {
+    "block": 27,
+    "end": 16,
+    "entries": 89,
+    "prev": "Snake, c'est du gaz ! Ne respire pas !\n",
+    "next": "Ta O2 Gauge devrait apparaître\nau-dessous de ta LIFE Gauge. Si tu ne\nrespires pas, la jauge baissera.\n"
+  },
+  {
+    "block": 28,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 29,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 30,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 31,
+    "end": 6,
+    "entries": 36,
+    "prev": "posture. Be careful not to make noise\nwhen you're near them.\n",
+    "next": "Malgré la thérapie génétique, les soldats\ngénomiques ont besoin de dormir.\n"
+  },
+  {
+    "block": 32,
+    "end": 2,
+    "entries": 12,
+    "prev": "Try to find it.\n",
+    "next": "Prends l'ascenseur pour changer d'étage.\nIl doit y avoir un ascenseur quelque part.\n"
+  },
+  {
+    "block": 33,
+    "end": 4,
+    "entries": 18,
+    "prev": "Snake, prends l'ascenseur pour changer\nd'étage.\n",
+    "next": "Pour appeler l'ascenseur, utilise le bouton\ndu panneau de commande, en appuyant\nsur le bouton Action.\n"
+  },
+  {
+    "block": 34,
+    "end": 6,
+    "entries": 31,
+    "prev": "Be careful. The elevator won't work in\neither Alert Mode or Evasion Mode.\n",
+    "next": "Prends l'ascenseur pour changer d'étage.\nPour choisir un étage, utilise le\npanneau de commande situé\n"
+  },
+  {
+    "block": 35,
+    "end": 1,
+    "entries": 6,
+    "prev": "It looks like the chief is being held in a\ncell. Find some way to get in there. Hurry\nup and get him out.\n",
+    "next": "On dirait que le chef est dans une\ncellule... Trouve un moyen d'entrer.\nSors-le vite de là.\n"
+  },
+  {
+    "block": 36,
+    "end": 3,
+    "entries": 18,
+    "prev": "But the security level of the card\nhas to be the same or higher than the\ndoor's level.\n",
+    "next": "Snake, cette porte est protégée par un\nsystème de sécurité. Impossible de l'ouvrir\nsans le bon passe.\n"
+  },
+  {
+    "block": 37,
+    "end": 4,
+    "entries": 24,
+    "prev": "There must be some other way to get in.\nUse the First-Person View Button to look\naround in First-Person View.\n",
+    "next": "Snake, cette porte est protégée par un\nsystème de sécurité. Impossible de l'ouvrir\nsans le bon passe.\n"
+  },
+  {
+    "block": 38,
+    "end": 2,
+    "entries": 12,
+    "prev": "Take a look around in First-Person\nView Mode.\n",
+    "next": "Snake, le signal du chef du DARPA vient\nde ce secteur. Il doit y avoir un moyen d'y\ndescendre.\n"
+  },
+  {
+    "block": 39,
+    "end": 20,
+    "entries": 120,
+    "prev": "It looks like the place is protected by\ninfrared sensors. Somehow you'll have to\nmake it past the beams.\n",
+    "next": "Si tu as des questions sur les armes ou\nl'équipement, pose-les à Nastasha,\nnotre analyste militaire.\n"
+  },
+  {
+    "block": 40,
+    "end": 3,
+    "entries": 18,
+    "prev": "You should be able to see where the trap-\ndoors are if you use your thermal\ngoggles.\n",
+    "next": "Snake. Fais attention. Il y a des trappes\npar ici. La chute te tuerait.\n"
+  },
+  {
+    "block": 41,
+    "end": 18,
+    "entries": 108,
+    "prev": "Snake, shoot the pipe! You can blind him\nwith the steam.\n",
+    "next": "Veille à ce qu'il n'arrive rien au président\nBaker. S'il meurt, c'est fini.\n"
+  },
+  {
+    "block": 42,
+    "end": 4,
+    "entries": 24,
+    "prev": "But make sure the noise doesn't alert the\nenemy.\n",
+    "next": "Snake, il y des caméras armées par ici. Si\nelles te détectent, elles ouvriront le feu.\n"
+  },
+  {
+    "block": 43,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 44,
+    "end": 283,
+    "entries": 1697,
+    "prev": "Snake, if you shoot a fire extinguisher,\nits pressurized contents will spray out.\nThis could distract enemy soldiers.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 45,
+    "end": 5,
+    "entries": 24,
+    "prev": "Snake, c'est du gaz ! Ne respire pas !\n",
+    "next": "Ta O2 Gauge devrait apparaître\nau-dessous de ta LIFE Gauge. Si tu ne\nrespires pas, la jauge baissera.\n"
+  },
+  {
+    "block": 46,
+    "end": 17,
+    "entries": 102,
+    "prev": "When you find out where a mine is, crawl\nforward and try to recover it.\n",
+    "next": "Si de là tu te diriges vers le Nord, tu\ndevrais tomber sur l'entrepôt à ogives.\n"
+  },
+  {
+    "block": 47,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, get down on your belly there. Even\nif the tank comes straight at you, you'll be\nsafe. It'll just drive right over you.\n",
+    "next": "Snake, mets-toi ici sur le ventre. Même si\nle tank fonce droit sur toi, ça ira. Il passera\nsur toi, c'est tout.\n"
+  },
+  {
+    "block": 48,
+    "end": 14,
+    "entries": 84,
+    "prev": "Be careful. You absolutely must not use\nweapons in that area.\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 49,
+    "end": 8,
+    "entries": 36,
+    "prev": "Vraiment ? Où ça ?\n",
+    "next": "Elle est allée aux toilettes.\n"
+  },
+  {
+    "block": 50,
+    "end": 5,
+    "entries": 30,
+    "prev": "Snake, I'm worried about Emmerich. Hurry\nup and get to him!\n",
+    "next": "Que de cadavres ! C'est comme s'ils\navaient tous été lacérés par un sabre.\n"
+  },
+  {
+    "block": 51,
+    "end": 41,
+    "entries": 246,
+    "prev": "Snake, if you destroy the faces of those\nstatues, you should be able to disturb\nMantis's psychic powers.\n",
+    "next": "N'utilise pas ton arme. Essaie de\nl'assommer.\n"
+  },
+  {
+    "block": 52,
+    "end": 3,
+    "entries": 18,
+    "prev": "It's Psycho Mantis. He's controlling Meryl.\nThat tune is his mind-control music.\n",
+    "next": "N'utilise pas ton arme. Essaie de\nl'assommer.\n"
+  },
+  {
+    "block": 53,
+    "end": 32,
+    "entries": 192,
+    "prev": "Snake, if you destroy the faces of those\nstatues, you should be able to disturb\nMantis's psychic powers.\n",
+    "next": "Il devine les mouvements de ta manette\navec ses pouvoirs psychiques. C'est\ncomme ça qu'il esquive tes attaques.\n"
+  },
+  {
+    "block": 54,
+    "end": 3,
+    "entries": 12,
+    "prev": "Snake, Meryl t'attend !\n",
+    "next": "On ne fait pas attendre les femmes.\n"
+  },
+  {
+    "block": 55,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, Meryl's in danger! Find a sniper\nrifle so you can shoot back at Wolf! It's\nthe only way to save Meryl!\n",
+    "next": "Meryl est en danger ! Trouve un fusil\nSniper pour riposter à Wolf ! C'est le seul\nmoyen de sauver Meryl !\n"
+  },
+  {
+    "block": 56,
+    "end": 5,
+    "entries": 30,
+    "prev": "You're terrible, Snake!!\n",
+    "next": "Snake ! Ça va pas ? Tu essaies de tuer\nMeryl ou quoi ?\n"
+  },
+  {
+    "block": 57,
+    "end": 2,
+    "entries": 12,
+    "prev": "Snake, you're a poor excuse for a man!...\n",
+    "next": "Bon sang, quelle idée m'a pris de lui faire\nconfiance !\n"
+  },
+  {
+    "block": 58,
+    "end": 1,
+    "entries": 6,
+    "prev": "You got a sniper rifle? You can use that\nagainst Sniper Wolf. Hurry up and save\nMeryl!\n",
+    "next": "Tu as un fusil Sniper ? Utilise-le contre\nSniper Wolf. Fais vite et sauve Meryl !\n"
+  },
+  {
+    "block": 59,
+    "end": 4,
+    "entries": 24,
+    "prev": "First you've got to retrieve your items.\n",
+    "next": "Snake, attention. Ils ont posé de nouvelles\ncaméras armées et augmenté les\npatrouilles. Ils ne veulent pas te perdre.\n"
+  },
+  {
+    "block": 60,
+    "end": 3,
+    "entries": 18,
+    "prev": "Hurry! Throw it away!\n",
+    "next": "Snake, vire cette bombe de tes affaires !\n"
+  },
+  {
+    "block": 61,
+    "end": 22,
+    "entries": 1164,
+    "prev": "...I don't know. I can't imagine what he\ncould be thinking...\n",
+    "next": "Le garde est un homme comme nous. Il\ndort et il va aux toilettes. C'est ta chance.\n"
+  },
+  {
+    "block": 62,
+    "end": 2,
+    "entries": 12,
+    "prev": "They're probably being kept somewhere\nclose by.\n",
+    "next": "Snake, attends un peu. Tu as oublié tes\naffaires.\n"
+  },
+  {
+    "block": 63,
+    "end": 8,
+    "entries": 42,
+    "prev": "Voici comment descendre.\n",
+    "next": "Appuie sur le bouton A pour t'écarter du\nmur et utilise le Stick directionnel pour\ndescendre.\n"
+  },
+  {
+    "block": 64,
+    "end": 2,
+    "entries": 12,
+    "prev": "Snake, it's time for you to take him on!\n",
+    "next": "Liquid est toujours en train de tourner\nau-dessus de la tour B. Il t'attend...\n"
+  },
+  {
+    "block": 65,
+    "end": 45,
+    "entries": 269,
+    "prev": "You're incredible, Snake.\n",
+    "next": "Liquid est toujours en train de tourner\nau-dessus de la tour B. Il t'attend...\n"
+  },
+  {
+    "block": 66,
+    "end": 20,
+    "entries": 119,
+    "prev": "Something with a longer range than an\nordinary weapon.\n",
+    "next": "Liquid est toujours en train de tourner\nau-dessus de la tour B. Il t'attend...\n"
+  },
+  {
+    "block": 67,
+    "end": 13,
+    "entries": 78,
+    "prev": "I won't.\n",
+    "next": "Colonel, écoute ça. J'ai trouvé un\nparachute à côté des débris du Hind.\n"
+  },
+  {
+    "block": 68,
+    "end": 2,
+    "entries": 12,
+    "prev": "There should be a cargo elevator that you\ncan take down somewhere around there.\nTry to find it.\n",
+    "next": "L'entrée de la base souterraine est un peu\nplus bas.\n"
+  },
+  {
+    "block": 69,
+    "end": 3,
+    "entries": 18,
+    "prev": "Yeah. I like a sauna now and then, but\nthis is too much.\n",
+    "next": "Fais gaffe à la vapeur. C'est dangereux.\n"
+  },
+  {
+    "block": 70,
+    "end": 3,
+    "entries": 18,
+    "prev": "Why don't you ask Dr. Emmerich?\n",
+    "next": "Snake, ce ne serait pas l'ascenseur\nqui descend à la base souterraine du\nMetal Gear ?\n"
+  },
+  {
+    "block": 71,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, take that elevator all the way down\nto the underground base.\n",
+    "next": "Snake, prends cet ascenseur jusqu'à la\nbase souterraine.\n"
+  },
+  {
+    "block": 72,
+    "end": 11,
+    "entries": 66,
+    "prev": "It looks like that elevator you were riding\non won't go any further down. Switch to\nthe other elevator.\n",
+    "next": "Le Metal Gear est au-dessous. Fais vite !\n"
+  },
+  {
+    "block": 73,
+    "end": 2,
+    "entries": 12,
+    "prev": "They're just birds. What makes you hate\nthem so much?\n",
+    "next": "Snake, tuer tous ces corbeaux ne\nservira pas à grand chose, tu sais.\n"
+  },
+  {
+    "block": 74,
+    "end": 15,
+    "entries": 78,
+    "prev": "Je suis là, Snake. Pourquoi ?\n",
+    "next": "Oh, rien... Ce n'est pas grave.\n"
+  },
+  {
+    "block": 75,
+    "end": 13,
+    "entries": 78,
+    "prev": "Stop that launch!\n",
+    "next": "Sa fréquence est le 141.52.\n"
+  },
+  {
+    "block": 76,
+    "end": 5,
+    "entries": 24,
+    "prev": "Snake, recompose les codes PAL !\n",
+    "next": "Snake, il ne faut pas que la caméra te voie\ninsérer la clé.\n"
+  },
+  {
+    "block": 77,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, what are you doing? Go after\nLiquid!\n",
+    "next": "Bon sang, Snake, cours après Liquid !\n"
+  },
+  {
+    "block": 78,
+    "end": 1,
+    "entries": 6,
+    "prev": "What the hell are you doing, Snake!?\nYou've got to stop Metal Gear!\n",
+    "next": "Mais qu'est-ce que tu fous, Snake ? Tu\ndois arrêter le Metal Gear !\n"
+  },
+  {
+    "block": 79,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, we don't need a rattrap. We need\nsomeone to stop that goddamn nuke from\ngetting launched!\n",
+    "next": "Snake, ce n'est pas d'un piège à rats dont\non a besoin, mais d'empêcher le lancement\nde cette saleté de tête nucléaire !\n"
+  },
+  {
+    "block": 80,
+    "end": 2,
+    "entries": 12,
+    "prev": "Snake, is killing rats really that fun?\nTorturing small animals is a sign of a\nwarped mind, you know.\n",
+    "next": "Snake, ce n'est pas d'un piège à rats dont\non a besoin, mais d'empêcher le lancement\nde cette saleté de tête nucléaire !\n"
+  },
+  {
+    "block": 81,
+    "end": 1,
+    "entries": 6,
+    "prev": "Press the Action Button to drop down.\n",
+    "next": "Appuie sur le Bouton Action pour\ndescendre.\n"
+  },
+  {
+    "block": 82,
+    "end": 2,
+    "entries": 12,
+    "prev": "Approach the ladder and press the Action\nButton to climb it.\n",
+    "next": "Snake, pour grimper à une échelle ou en\ndescendre, appuie sur le bouton Action\nprès de l'échelle.\n"
+  },
+  {
+    "block": 83,
+    "end": 1,
+    "entries": 6,
+    "prev": "Snake, be careful. You won't be able to\ncontrol your missile in an area with\nelectronic jamming.\n",
+    "next": "Prudence, Snake. Un brouillage\nélectronique t'empêchera de contrôler ton\nmissile dans ce secteur.\n"
+  },
+  {
+    "block": 84,
+    "end": 2,
+    "entries": 12,
+    "prev": "Well done, Snake!\n",
+    "next": "Snake, tu as une meilleure prise. Tes\nefforts commencent à payer.\n"
+  },
+  {
+    "block": 85,
+    "end": 2,
+    "entries": 12,
+    "prev": "Well done, Snake!\n",
+    "next": "Snake, tu as une meilleure prise. Tes\nefforts commencent à payer.\n"
+  },
+  {
+    "block": 86,
+    "end": 3,
+    "entries": 18,
+    "prev": "Now this is the stuff legends are made of!\n",
+    "next": "Snake, tu as une meilleure prise. Tes\nefforts commencent à payer.\n"
+  },
+  {
+    "block": 87,
+    "end": 3,
+    "entries": 18,
+    "prev": "Now this is the stuff legends are made of!\n",
+    "next": "Snake, tu as une meilleure prise. Tes\nefforts commencent à payer.\n"
+  },
+  {
+    "block": 88,
+    "end": 3,
+    "entries": 18,
+    "prev": "Snake! You're a machine! Absolutely\nincredible!!\n",
+    "next": "Snake, tu as une meilleure prise. Tes\nefforts commencent à payer.\n"
+  },
+  {
+    "block": 89,
+    "end": 3,
+    "entries": 18,
+    "prev": "Snake! You're a machine! Absolutely\nincredible!!\n",
+    "next": "Snake, tu as une meilleure prise. Tes\nefforts commencent à payer.\n"
+  },
+  {
+    "block": 90,
+    "end": 4,
+    "entries": 18,
+    "prev": "Snake, tu comptes continuer comme ça\npendant longtemps ?\n",
+    "next": "Vous ne seriez pas un peu narcissique,\nnon ?\n"
+  },
+  {
+    "block": 91,
+    "end": 4,
+    "entries": 18,
+    "prev": "Snake, tu comptes continuer comme ça\npendant longtemps ?\n",
+    "next": "Vous ne seriez pas un peu narcissique,\nnon ?\n"
+  },
+  {
+    "block": 92,
+    "end": 152,
+    "entries": 906,
+    "prev": "..........\n",
+    "next": "Naomi, je vous en prie, parlez-moi. Juste\npour me faire oublier la douleur.\n"
+  },
+  {
+    "block": 93,
+    "end": 101,
+    "entries": 600,
+    "prev": "..........\n",
+    "next": "Naomi, je vous en prie, parlez-moi. Juste\npour me faire oublier la douleur.\n"
+  },
+  {
+    "block": 94,
+    "end": 79,
+    "entries": 438,
+    "prev": "Tu as changé, Colonel... beaucoup changé.\n",
+    "next": "Le Metal Gear... un projet secret d'arme\natomique de pointe... La Maison-Blanche\nest au courant ?\n"
+  },
+  {
+    "block": 95,
+    "end": 101,
+    "entries": 600,
+    "prev": "..........\n",
+    "next": "Naomi, je vous en prie, parlez-moi. Juste\npour me faire oublier la douleur.\n"
+  },
+  {
+    "block": 96,
+    "end": 1,
+    "entries": 6,
+    "prev": "Look at the radar! It's picking up the\nDARPA chief. He's the green dot. Hurry\nand rescue him.\n",
+    "next": "Regardez le radar, il a trouvé le chef du\nDARPA. C'est le point vert. Allez vite le\nsauver.\n"
+  },
+  {
+    "block": 97,
+    "end": 4,
+    "entries": 30,
+    "prev": "..........\n",
+    "next": "Le chef du DARPA. Le pauvre... Une crise\ncardiaque juste après avoir été sauvé.\n"
+  },
+  {
+    "block": 98,
+    "end": 160,
+    "entries": 953,
+    "prev": "Prudence, Snake.\n",
+    "next": "Comment ça va, Snake ? Vous vous êtes\nhabitué au radar ?\n"
+  },
+  {
+    "block": 99,
+    "end": 8,
+    "entries": 54,
+    "prev": "..........\n",
+    "next": "Ce sont les toilettes pour dames !\n"
+  },
+  {
+    "block": 100,
+    "end": 159,
+    "entries": 948,
+    "prev": "Prudence, Snake.\n",
+    "next": "Comment ça va, Snake ? Vous vous êtes\nhabitué au radar ?\n"
+  },
+  {
+    "block": 101,
+    "end": 18,
+    "entries": 78,
+    "prev": "Vous êtes blessé, Snake ?\n",
+    "next": "Est-ce que tout va bien, Snake ?\n"
+  },
+  {
+    "block": 102,
+    "end": 176,
+    "entries": 1055,
+    "prev": "..........\n",
+    "next": "A vous de jouer, Snake...\n"
+  },
+  {
+    "block": 103,
+    "end": 7,
+    "entries": 54,
+    "prev": "...Like a premonition or something...\n",
+    "next": "A vous de jouer, Snake...\n"
+  },
+  {
+    "block": 104,
+    "end": 32,
+    "entries": 202,
+    "prev": "Thanks, Mei Ling...\n",
+    "next": "S'il vous plaît, Snake, tenez bon.\n"
+  },
+  {
+    "block": 105,
+    "end": 210,
+    "entries": 1260,
+    "prev": "..........\n",
+    "next": "A vous de jouer, Snake...\n"
+  },
+  {
+    "block": 106,
+    "end": 203,
+    "entries": 1217,
+    "prev": "..........\n",
+    "next": "A vous de jouer, Snake...\n"
+  },
+  {
+    "block": 107,
+    "end": 22,
+    "entries": 90,
+    "prev": "Vous êtes blessé, Snake ?\n",
+    "next": "Est-ce que tout va bien, Snake ?\n"
+  },
+  {
+    "block": 108,
+    "end": 16,
+    "entries": 66,
+    "prev": "Vous êtes blessé, Snake ?\n",
+    "next": "Est-ce que tout va bien, Snake ?\n"
+  },
+  {
+    "block": 109,
+    "end": 8,
+    "entries": 60,
+    "prev": "Did you call, Snake?\n",
+    "next": "A vous de jouer, Snake...\n"
+  },
+  {
+    "block": 110,
+    "end": 161,
+    "entries": 959,
+    "prev": "Tenez bon, Snake !\n",
+    "next": "Comment ça va, Snake ? Vous vous êtes\nhabitué au radar ?\n"
+  },
+  {
+    "block": 111,
+    "end": 1,
+    "entries": 6,
+    "prev": ".........\n",
+    "next": "..........\n"
+  },
+  {
+    "block": 112,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 113,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 114,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 115,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 116,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 117,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 118,
+    "end": 18,
+    "entries": 108,
+    "prev": "Biggest drawback to revolver style\nhandguns is the reload time. That's your\nchance.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 119,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 120,
+    "end": 163,
+    "entries": 972,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 121,
+    "end": 10,
+    "entries": 60,
+    "prev": "With your weapons, the only way to beat it\nis to attack the soldiers inside through the\nhatch.\n",
+    "next": "Utilisez la Chaff à distance pour tromper\nson système électronique.\n"
+  },
+  {
+    "block": 122,
+    "end": 1,
+    "entries": 6,
+    "prev": "Use your chaff at a long distance to fool\nits electronic systems.\n",
+    "next": "Utilisez la Chaff à distance pour tromper\nson système électronique.\n"
+  },
+  {
+    "block": 123,
+    "end": 45,
+    "entries": 269,
+    "prev": "It is the least we could do after\nlaying them.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 124,
+    "end": 158,
+    "entries": 941,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 125,
+    "end": 19,
+    "entries": 114,
+    "prev": "This is our only chance to talk alone\ntogether. I was sure she was in here...\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 126,
+    "end": 20,
+    "entries": 119,
+    "prev": "But Psycho Mantis is one of the most\npowerful. Be careful.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 127,
+    "end": 18,
+    "entries": 108,
+    "prev": "You should call Campbell and wait for his\ninstructions.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 128,
+    "end": 7,
+    "entries": 42,
+    "prev": "Get up on that roof where you will have a\nclean shot at him.\n",
+    "next": "Vous avez des Stinger. Maintenant, vous\navez au moins une chance contre le\nHind...\n"
+  },
+  {
+    "block": 129,
+    "end": 16,
+    "entries": 96,
+    "prev": "You are under long-distance attack.\nShoot back with your sniper rifle.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 130,
+    "end": 16,
+    "entries": 96,
+    "prev": "It might be a good place to take out your\nenemy with your sniper rifle.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 131,
+    "end": 21,
+    "entries": 126,
+    "prev": "They're causing immeasurable damage\nto the environment.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 132,
+    "end": 14,
+    "entries": 84,
+    "prev": "Same here, Snake.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 133,
+    "end": 161,
+    "entries": 960,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 134,
+    "end": 206,
+    "entries": 1230,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 135,
+    "end": 222,
+    "entries": 1324,
+    "prev": "You will need grenades and chaff,\nso grab as much as you can.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 136,
+    "end": 265,
+    "entries": 1574,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 137,
+    "end": 210,
+    "entries": 1243,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 138,
+    "end": 261,
+    "entries": 1544,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 139,
+    "end": 226,
+    "entries": 1333,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 140,
+    "end": 251,
+    "entries": 1483,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 141,
+    "end": 227,
+    "entries": 1351,
+    "prev": "I will not allow this pain and anxiety to\npass on to yet another generation.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 142,
+    "end": 20,
+    "entries": 120,
+    "prev": "Snake, hurry up to the Communications\nTower.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 143,
+    "end": 112,
+    "entries": 655,
+    "prev": "The world has never seen the balance of\npower shift so quickly and dramatically.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 144,
+    "end": 16,
+    "entries": 96,
+    "prev": "If you use chaff, you will be able to\ndisable it.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 145,
+    "end": 18,
+    "entries": 108,
+    "prev": "Or you can shoot them out with a firearm\ntoo, I imagine.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 146,
+    "end": 21,
+    "entries": 126,
+    "prev": "Cigarettes make you weak, in mind and\nbody. They're bad for you.\n",
+    "next": "Ici Nastasha Romanenko. C'est un plaisir\nde travailler avec vous, Solid Snake.\n"
+  },
+  {
+    "block": 147,
+    "end": 13,
+    "entries": 78,
+    "prev": "Oh. In that case, you had better not mess\nwith it.\n",
+    "next": "Vous avez trouvé des Stinger. Génial !\n"
+  },
+  {
+    "block": 148,
+    "end": 7,
+    "entries": 36,
+    "prev": "Vous avez trouvé Meryl ?\n",
+    "next": "En quelque sorte. Je l'ai vue aller aux\ntoilettes, mais...\n"
+  },
+  {
+    "block": 149,
+    "end": 4,
+    "entries": 23,
+    "prev": "Please don't lose, Snake!\n",
+    "next": "Le camouflage optique dévie la lumière\nautour de l'utilisateur,\n"
+  },
+  {
+    "block": 150,
+    "end": 9,
+    "entries": 54,
+    "prev": "Gimme a break...\n",
+    "next": "Snake, pas les chiens... s'il vous plaît !\n"
+  },
+  {
+    "block": 151,
+    "end": 25,
+    "entries": 150,
+    "prev": "That's all I can do for you, Snake...\n",
+    "next": "Qu'est-ce que vous faites ? C'est le\nmoment de sortir d'ici, Snake !\n"
+  },
+  {
+    "block": 152,
+    "end": 17,
+    "entries": 96,
+    "prev": "Snake, c'est la porte de la passerelle.\n",
+    "next": "Même avec le passe, elle ne s'ouvre pas.\n"
+  },
+  {
+    "block": 153,
+    "end": 29,
+    "entries": 168,
+    "prev": "..........\n",
+    "next": "Snake, je vous rejoins.\n"
+  },
+  {
+    "block": 154,
+    "end": 30,
+    "entries": 174,
+    "prev": "..........\n",
+    "next": "Snake, je vous rejoins.\n"
+  },
+  {
+    "block": 155,
+    "end": 2,
+    "entries": 12,
+    "prev": "You call this \"once in a while\"?\n",
+    "next": "Vous êtes à la chaufferie ? Les tuyaux\ndatent un peu. De temps en temps, ils\ncrachent de la vapeur. Attention.\n"
+  },
+  {
+    "block": 156,
+    "end": 3,
+    "entries": 18,
+    "prev": "It's not there yet, so you'll just have to\nwait.\n",
+    "next": "Si vous descendez avec le monte-charge,\nvous arriverez à la base souterraine du\nMetal Gear.\n"
+  },
+  {
+    "block": 157,
+    "end": 3,
+    "entries": 18,
+    "prev": "It's not there yet, so you'll just have to\nwait.\n",
+    "next": "Si vous descendez avec le monte-charge,\nvous arriverez à la base souterraine du\nMetal Gear.\n"
+  },
+  {
+    "block": 158,
+    "end": 6,
+    "entries": 36,
+    "prev": "That elevator won't take you down all the\nway, so you'll have to switch to the No. 2\nelevator at the relay point.\n",
+    "next": "Snake, l'ascenseur ne bougera pas si\nvous n'appuyez pas sur le bouton. Il y a\nun panneau de commande.\n"
+  },
+  {
+    "block": 159,
+    "end": 9,
+    "entries": 54,
+    "prev": "The No. 2 elevator is next to you, right?\nTransfer to that one.\n",
+    "next": "Cet ascenseur sert à transporter des\nvéhicules et du matériel de chantier\nvers la base souterraine.\n"
+  },
+  {
+    "block": 160,
+    "end": 2,
+    "entries": 12,
+    "prev": "Metal Gear's underground maintenance\nbase is just past there.\n",
+    "next": "Si vous prenez cet ascenseur, vous\narriverez dans le hangar.\n"
+  },
+  {
+    "block": 161,
+    "end": 14,
+    "entries": 84,
+    "prev": "There are a lot of crows here.\n",
+    "next": "Si vous prenez cet ascenseur, vous\narriverez dans le hangar.\n"
+  },
+  {
+    "block": 162,
+    "end": 10,
+    "entries": 60,
+    "prev": "Crows... You got me.\n",
+    "next": "Il y avait déjà des corbeaux ici avant.\n"
+  },
+  {
+    "block": 163,
+    "end": 2,
+    "entries": 12,
+    "prev": "Snake! I'm opening the door!\n",
+    "next": "J'ai pénétré le système de sécurité.\n"
+  },
+  {
+    "block": 164,
+    "end": 325,
+    "entries": 2440,
+    "prev": "In the meantime, you should head to the\nControl Room.\n",
+    "next": "Elle est déguisée en terroriste. Son\napparence a changé mais à l'intérieur elle\nest la même.\n"
+  },
+  {
+    "block": 165,
+    "end": 21,
+    "entries": 126,
+    "prev": "If you look like you're about to fall off the\nback of Rex, press any button rapidly.\nYou'll be able to climb up more quickly.\n",
+    "next": "Si vous cherchez vos affaires, elles sont\nprès de la table de torture. Vous n'allez\npas les chercher ?\n"
+  },
+  {
+    "block": 166,
+    "end": 2,
+    "entries": 12,
+    "prev": "You call this \"once in a while\"?\n",
+    "next": "Vous êtes à la chaufferie ? Les tuyaux\ndatent un peu. De temps en temps, ils\ncrachent de la vapeur. Attention.\n"
+  },
+  {
+    "block": 167,
+    "end": 5,
+    "entries": 30,
+    "prev": "What is it?\n",
+    "next": "Sois prudent, Snake. Ce sas est équipé de\ncapteurs infrarouges.\n"
+  },
+  {
+    "block": 168,
+    "end": 1,
+    "entries": 6,
+    "prev": "I think you might be able to fool the tank's\nelectronic systems with a chaff grenade.\n",
+    "next": "Tu devrais pouvoir fausser le système\nélectronique du tank avec une grenade\nChaff.\n"
+  },
+  {
+    "block": 169,
+    "end": 27,
+    "entries": 162,
+    "prev": "That's an air cleaner for blowing tiny\nparticles of dust off people's bodies\nbefore they enter the lab.\n",
+    "next": "Le Dr. Emmerich est sûrement dans son\nlabo dans la partie nord-est de cet étage.\n"
+  },
+  {
+    "block": 170,
+    "end": 6,
+    "entries": 36,
+    "prev": "Then I guess you'll just have to go and\nfind out.\n",
+    "next": "Meryl, ce tas de cadavres... C'est une de\ntes œuvres ?\n"
+  },
+  {
+    "block": 171,
+    "end": 4,
+    "entries": 720,
+    "prev": "Snake, if you walk on that floor normally,\nit'll make a lot of noise and the enemy will\nhear you. Try crawling.\n",
+    "next": "Avec un masque, tu devrais pouvoir\nsurvivre au gaz pendant pas mal de\ntemps.\n"
+  },
+  {
+    "block": 172,
+    "end": 118,
+    "entries": 696,
+    "prev": "J'ai été fortement impressionné par ta\nmanière de t'échapper.\n",
+    "next": "Le type de la prison ?\n"
+  },
+  {
+    "block": 173,
+    "end": 63,
+    "entries": 1074,
+    "prev": "Snake, that's the only way to the Warhead\nStorage Building. You'll never get there\nunless you do something about that tank.\n",
+    "next": "Avec un masque, tu devrais pouvoir\nsurvivre au gaz pendant pas mal de\ntemps.\n"
+  },
+  {
+    "block": 174,
+    "end": 1,
+    "entries": 6,
+    "prev": "Okay. Ready to go?\n",
+    "next": "Bien. Tu es prêt ?\n"
+  },
+  {
+    "block": 175,
+    "end": 3,
+    "entries": 18,
+    "prev": "Where are you going, Snake?\n",
+    "next": "Snake, que fais-tu ?\n"
+  },
+  {
+    "block": 176,
+    "end": 5,
+    "entries": 30,
+    "prev": "Where are you going, Snake?\n",
+    "next": "Bien. Tu es prêt ?\n"
+  },
+  {
+    "block": 177,
+    "end": 13,
+    "entries": 72,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 178,
+    "end": 19,
+    "entries": 108,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 179,
+    "end": 22,
+    "entries": 126,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 180,
+    "end": 17,
+    "entries": 96,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 181,
+    "end": 12,
+    "entries": 66,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 182,
+    "end": 15,
+    "entries": 84,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 183,
+    "end": 23,
+    "entries": 132,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 184,
+    "end": 23,
+    "entries": 132,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 185,
+    "end": 61,
+    "entries": 358,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 186,
+    "end": 19,
+    "entries": 108,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 187,
+    "end": 9,
+    "entries": 54,
+    "prev": "Snake, a rat ate that key. You'll have to\nget it back. Follow the rat's route!\n",
+    "next": "Snake, as-tu trouvé la clé ?\n"
+  },
+  {
+    "block": 188,
+    "end": 43,
+    "entries": 252,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 189,
+    "end": 68,
+    "entries": 402,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 190,
+    "end": 60,
+    "entries": 354,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 191,
+    "end": 60,
+    "entries": 354,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 192,
+    "end": 140,
+    "entries": 832,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 193,
+    "end": 62,
+    "entries": 366,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 194,
+    "end": 61,
+    "entries": 360,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 195,
+    "end": 17,
+    "entries": 96,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 196,
+    "end": 80,
+    "entries": 474,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 197,
+    "end": 11,
+    "entries": 60,
+    "prev": "Snake, ici McDonell Miller. Ça fait un bail.\n",
+    "next": "Maître ? Qu'est-ce que vous faites là ?\n"
+  },
+  {
+    "block": 198,
+    "end": 12,
+    "entries": 66,
+    "prev": "Ici Snake. Colonel, tu me reçois ?\n",
+    "next": "Cinq sur cinq. Quelle est la situation ?\n"
+  },
+  {
+    "block": 199,
+    "end": 11,
+    "entries": 66,
+    "prev": "Two F-16s just took off from Galena and\nare headed your way. The terrorists' radar\nshould have already picked them up.\n",
+    "next": "Ici Snake. Je suis devant l'installation de\nrecyclage.\n"
+  },
+  {
+    "block": 200,
+    "end": 17,
+    "entries": 101,
+    "prev": "But first, let me explain about your Soliton\nRadar System.\n",
+    "next": "Plus que 18 heures avant la fin de\nl'ultimatum. Pas de temps à perdre !\n"
+  },
+  {
+    "block": 201,
+    "end": 18,
+    "entries": 108,
+    "prev": "You never know.\n",
+    "next": "Snake, la météo n'a pas d'effet sur le radar\nmais une fois découvert par l'ennemi, vous\nne pourrez plus vous en servir.\n"
+  },
+  {
+    "block": 202,
+    "end": 35,
+    "entries": 209,
+    "prev": "You never know.\n",
+    "next": "Plus que 18 heures avant la fin de\nl'ultimatum. Pas de temps à perdre !\n"
+  },
+  {
+    "block": 203,
+    "end": 10,
+    "entries": 60,
+    "prev": "Snake, we don't have time to debate. Get\nout of there and find President Baker!\n",
+    "next": "Naomi, qu'est-ce qu'il a eu, le chef ?\n"
+  },
+  {
+    "block": 204,
+    "end": 6,
+    "entries": 36,
+    "prev": "So that was Mantis...?\n",
+    "next": "Naomi, je viens d'avoir comme\nune hallucination. Ça vient\ndes nanomachines ?\n"
+  },
+  {
+    "block": 205,
+    "end": 25,
+    "entries": 150,
+    "prev": "Snake, I'm counting on you.\n",
+    "next": "Colonel, il est mort. Mais qu'est-ce qui se\npasse ?\n"
+  },
+  {
+    "block": 206,
+    "end": 18,
+    "entries": 108,
+    "prev": "...See ya there!\n",
+    "next": "Snake, j'ai ouvert la porte de chargement.\n"
+  },
+  {
+    "block": 207,
+    "end": 33,
+    "entries": 198,
+    "prev": "Hmmmm...I'd rather not, but maybe that's\nwhat he wants...\n",
+    "next": "Gray Fox... Colonel, ce ninja, c'est Gray\nFox. Aucun doute.\n"
+  },
+  {
+    "block": 208,
+    "end": 8,
+    "entries": 36,
+    "prev": "Bonne nouvelle.\n",
+    "next": "Je veux que tu prennes soin de lui. Où\nes-tu, là ?\n"
+  },
+  {
+    "block": 209,
+    "end": 12,
+    "entries": 60,
+    "prev": "Merci Snake. Grâce à toi.\n",
+    "next": "Naomi, Mantis étant vaincu, le lavage de\ncerveau de Meryl va s'estomper, hein ?\n"
+  },
+  {
+    "block": 210,
+    "end": 28,
+    "entries": 162,
+    "prev": "... Meryl !..........\n",
+    "next": "Attention, Snake, c'est un piège.\n"
+  },
+  {
+    "block": 211,
+    "end": 6,
+    "entries": 30,
+    "prev": "C'était juste, Snake.\n",
+    "next": "Ocelot... Tu me le paieras...\n"
+  },
+  {
+    "block": 212,
+    "end": 55,
+    "entries": 312,
+    "prev": "Ecoute-moi.\n",
+    "next": "Je n'ai pas pu la protéger.\n"
+  },
+  {
+    "block": 213,
+    "end": 15,
+    "entries": 78,
+    "prev": "Vous l'avez réparé ?\n",
+    "next": "Non, c'est bizarre. Il s'est mis en route\ntout seul. Il monte vers vous.\n"
+  },
+  {
+    "block": 214,
+    "end": 20,
+    "entries": 120,
+    "prev": "The guys who stole my stealth prototypes\nare in there with you!!!\n",
+    "next": "Snake, il y a un truc que j'ai oublié de vous\ndire.\n"
+  },
+  {
+    "block": 215,
+    "end": 30,
+    "entries": 174,
+    "prev": "Snake ! Ça va ?\n",
+    "next": "Y a-t-il d'autres prototypes de\ncamouflage, Otacon ?\n"
+  },
+  {
+    "block": 216,
+    "end": 35,
+    "entries": 192,
+    "prev": "On peut parler en sécurité ?\n",
+    "next": "Oui. Le moniteur est coupé.\n"
+  },
+  {
+    "block": 217,
+    "end": 47,
+    "entries": 270,
+    "prev": "Maître ?\n",
+    "next": "C'est au sujet de Naomi. Coupe ton\nmoniteur.\n"
+  },
+  {
+    "block": 218,
+    "end": 23,
+    "entries": 138,
+    "prev": "Yeah, thanks to the stealth gear.\n",
+    "next": "On dirait qu'ils ont terminé les préparatifs\ndu Metal Gear.\n"
+  },
+  {
+    "block": 219,
+    "end": 7,
+    "entries": 36,
+    "prev": "Ça avance ?\n",
+    "next": "Mmm... Un peu. J'ai dépassé le niveau de\nsécurité 3. C'était un homme prudent.\n"
+  },
+  {
+    "block": 220,
+    "end": 59,
+    "entries": 348,
+    "prev": "Snake, j'ai réussi !\n",
+    "next": "Vous avez passé la sécurité ?\n"
+  },
+  {
+    "block": 221,
+    "end": 15,
+    "entries": 78,
+    "prev": "Vous avez trouvé ?\n",
+    "next": "Non, je n'ai rien sur le système\nd'annulation mais j'ai découvert le motif de\nBaker.\n"
+  },
+  {
+    "block": 222,
+    "end": 20,
+    "entries": 120,
+    "prev": "So this key is actually three keys in\none... Clever.\n",
+    "next": "Snake, j'ai les fichiers top secret\nde Baker !\n"
+  },
+  {
+    "block": 223,
+    "end": 47,
+    "entries": 276,
+    "prev": "Snake. A propos de Naomi Hunter...\n",
+    "next": "Adressez-vous au Colonel. C'est lui qui\ns'en occupe.\n"
+  },
+  {
+    "block": 224,
+    "end": 91,
+    "entries": 546,
+    "prev": "...Okay, Snake!?\n",
+    "next": "Snake, vous me recevez ? C'est Naomi...\n"
+  },
+  {
+    "block": 225,
+    "end": 38,
+    "entries": 228,
+    "prev": "You've served your purpose. You may die\nnow!\n",
+    "next": "Merci, Snake. Le code de mise à feu est\nmaintenant saisi.\n"
+  },
+  {
+    "block": 226,
+    "end": 63,
+    "entries": 365,
+    "prev": "Oui... Je t'écoute.\n",
+    "next": "Qu'est-ce qui se passe au Pentagone ?!\nRéponds-moi !\n"
+  },
+  {
+    "block": 227,
+    "end": 33,
+    "entries": 198,
+    "prev": "Thanks, Snake.\n",
+    "next": "Snake, c'est moi. Vous avez arrêté Rex.\n"
+  },
+  {
+    "block": 228,
+    "end": 83,
+    "entries": 480,
+    "prev": "Tu vas bien ?\n",
+    "next": "Colonel, que s'est-il passé ?\n"
+  },
+  {
+    "block": 229,
+    "end": 15,
+    "entries": 89,
+    "prev": "It does, doesn't it? Well, let's get to know\neach other better.\n",
+    "next": "Hoohhh. Il est fou de voler en Hind par un\ntemps pareil.\n"
+  },
+  {
+    "block": 230,
+    "end": 14,
+    "entries": 60,
+    "prev": "Peu importe.\n",
+    "next": "Ce n'est pas une transmission par\nrafales. Tu es près ?\n"
+  },
+  {
+    "block": 231,
+    "end": 15,
+    "entries": 66,
+    "prev": "Peu importe.\n",
+    "next": "Ce n'est pas une transmission par\nrafales. Tu es près ?\n"
+  },
+  {
+    "block": 232,
+    "end": 4,
+    "entries": 24,
+    "prev": "You'll find out soon enough.\n",
+    "next": "Snake, il y a une bombe dans tes affaires.\n"
+  },
+  {
+    "block": 233,
+    "end": 12,
+    "entries": 48,
+    "prev": "Peu importe.\n",
+    "next": "Ce n'est pas une transmission par\nrafales. Tu es près ?\n"
+  }
+]
