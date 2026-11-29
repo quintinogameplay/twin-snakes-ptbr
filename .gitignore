@@ -27,6 +27,7 @@ textures-disc1-ptbr/
 
 # Generated patches and test captures
 *.json.gz
+Twin-Snakes-PT-BR-Steam-Deck-*.zip
 overflow.json
 codec-pool-overflows.json
 gcx-overflow.json
